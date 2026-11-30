@@ -20,6 +20,7 @@
   <modules>
     <module>xiaohashu-auth</module>
     <module>xiaoha-framework</module>
+    <module>xiaohashu-gateway</module>
   </modules>
 
   <properties>
